@@ -1,7 +1,7 @@
 {
   "pack": {
-    "min_format": 110,
-    "max_format": 115,
+    "min_format": 121,
+    "max_format": 121,
     "description": "allows you to craft wool stairs, slabs, and cushions using a stonecutter"
   }
 }
